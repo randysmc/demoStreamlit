@@ -16,3 +16,12 @@ modelo básico de autenticación (usuarios, roles con permisos)
 
 oracle
 
+
+
+
+
+
+
+Filtrar
+
+semanas, ambulatorio (todo fuera), hospitalizados, vivos y fallecidos.

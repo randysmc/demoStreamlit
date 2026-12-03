@@ -3,8 +3,13 @@ import streamlit as st
 from src.ingestion.excel_reader import read_excel_upload
 from src.validation.data_validator import validate_dataframe
 
+from src.auth.session import require_auth, require_permission
+
 
 def main():
+
+    require_auth()
+    # require_permission("REPORTES_VIEW") 
 
     st.title("Carga de información")
     st.caption("Importación de archivos epidemiológicos")

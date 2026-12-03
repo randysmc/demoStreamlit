@@ -35,3 +35,5 @@ def calculate_kpis(dataframe: pd.DataFrame) -> dict:
         "enfermedad_principal": enfermedad_principal,
         "departamento_principal": departamento_principal
     }
+
+

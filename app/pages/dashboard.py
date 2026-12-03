@@ -18,8 +18,13 @@ from app.components.charts import (
     render_cases_by_month_chart,
 )
 
+from src.auth.session import require_auth, require_permission
+
 
 def main():
+
+    require_auth()
+    # require_permission("REPORTES_VIEW") 
 
     st.title("Sala Situacional de Salud")
     st.caption("Panel de indicadores epidemiológicos")

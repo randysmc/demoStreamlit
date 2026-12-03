@@ -6,3 +6,5 @@ plotly
 oracledb
 sqlalchemy
 python-dotenv
+bcrypt
+extra-streamlit-components
